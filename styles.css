@@ -171,20 +171,26 @@ a { color: inherit; }
   gap: 8px;
 }
 .gofundme-logo {
-  height: 24px;
+  height: 18px;
+  max-height: 18px;
   width: auto;
+  max-width: 120px;
   flex-shrink: 0;
   display: block;
   mix-blend-mode: multiply;
   background: transparent;
+  object-fit: contain;
 }
 .gofundme-logo-small {
-  height: 20px;
+  height: 16px;
+  max-height: 16px;
   width: auto;
+  max-width: 100px;
   flex-shrink: 0;
   display: block;
   mix-blend-mode: multiply;
   background: transparent;
+  object-fit: contain;
 }
 .button-primary { background: var(--gold); color: var(--ink); }
 .button-light { background: #fff; color: var(--green-dark); }
