@@ -171,7 +171,7 @@ a { color: inherit; }
   gap: 8px;
 }
 .gofundme-logo {
-  height: 35px;
+  height: 24px;
   width: auto;
   flex-shrink: 0;
   display: block;
@@ -179,7 +179,7 @@ a { color: inherit; }
   background: transparent;
 }
 .gofundme-logo-small {
-  height: 28px;
+  height: 20px;
   width: auto;
   flex-shrink: 0;
   display: block;
