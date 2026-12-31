@@ -171,10 +171,9 @@ a { color: inherit; }
   gap: 8px;
 }
 .gofundme-logo {
-  height: 18px;
-  max-height: 18px;
-  width: auto;
-  max-width: 120px;
+  height: auto;
+  width: 80px !important;
+  max-width: 80px !important;
   flex-shrink: 0;
   display: block;
   mix-blend-mode: multiply;
@@ -182,10 +181,9 @@ a { color: inherit; }
   object-fit: contain;
 }
 .gofundme-logo-small {
-  height: 16px;
-  max-height: 16px;
-  width: auto;
-  max-width: 100px;
+  height: auto;
+  width: 70px !important;
+  max-width: 70px !important;
   flex-shrink: 0;
   display: block;
   mix-blend-mode: multiply;
