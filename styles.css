@@ -93,10 +93,11 @@ a { color: inherit; }
   min-height: 46px;
   display: inline-flex;
   align-items: center;
-  background: var(--green);
-  color: #fff;
+  background: var(--gold);
+  color: var(--ink);
   padding: 8px 18px;
   border-radius: 3px;
+  gap: 8px;
 }
 .menu-button { display: none; }
 
@@ -160,6 +161,30 @@ a { color: inherit; }
   font-weight: 800;
   text-decoration: none;
   cursor: pointer;
+}
+.button-with-icon {
+  gap: 10px;
+}
+.button-with-icon-small {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.gofundme-logo {
+  height: 35px;
+  width: auto;
+  flex-shrink: 0;
+  display: block;
+  mix-blend-mode: multiply;
+  background: transparent;
+}
+.gofundme-logo-small {
+  height: 28px;
+  width: auto;
+  flex-shrink: 0;
+  display: block;
+  mix-blend-mode: multiply;
+  background: transparent;
 }
 .button-primary { background: var(--gold); color: var(--ink); }
 .button-light { background: #fff; color: var(--green-dark); }
