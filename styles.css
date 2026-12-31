@@ -179,6 +179,9 @@ a { color: inherit; }
   mix-blend-mode: multiply;
   background: transparent;
   object-fit: contain;
+  transform: scale(0.5);
+  transform-origin: left center;
+  margin-right: -40px;
 }
 .gofundme-logo-small {
   height: auto;
@@ -189,6 +192,9 @@ a { color: inherit; }
   mix-blend-mode: multiply;
   background: transparent;
   object-fit: contain;
+  transform: scale(0.5);
+  transform-origin: left center;
+  margin-right: -35px;
 }
 .button-primary { background: var(--gold); color: var(--ink); }
 .button-light { background: #fff; color: var(--green-dark); }
